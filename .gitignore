@@ -1,0 +1,25 @@
+
+# Maven
+target/
+**/target/
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.sts4-cache/
+.vscode/
+
+# Build files
+build/
+dist/
+
+# Logs and generated files
+backend/startup-log.txt
+**/target_test-classes/
+*.class

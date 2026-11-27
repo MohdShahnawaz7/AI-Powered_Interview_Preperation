@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Java Quiz | InterviewPrep AI</title>
+
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="quiz-header">
+
+        <a href="index.html" class="brand">
+            ✦ InterviewPrep AI
+        </a>
+
+        <a href="index.html" class="back-link">
+            ← Dashboard
+        </a>
+
+    </header>
+
+
+    <!-- Main Quiz Container -->
+    <main class="quiz-container">
+
+
+<!-- Quiz Configuration -->
+<section id="configuration-area" class="quiz-card">
+
+    <div class="quiz-heading">
+        <span class="subject-label" id="config-subject">
+            SELECTED SUBJECT
+        </span>
+
+        <h1>Configure Your Quiz</h1>
+
+        <p>Choose your preferred topics and difficulty before starting.</p>
+    </div>
+
+    <div class="config-group">
+        <label for="topic-select">Select Topic</label>
+        <select id="topic-select">
+            <option value="All">All Topics</option>
+        </select>
+    </div>
+
+    <div class="config-group">
+        <label for="difficulty-select">Select Difficulty</label>
+        <select id="difficulty-select">
+            <option value="All">All Difficulties</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+        </select>
+    </div>
+
+    <div class="config-group">
+        <label for="question-count">Number of Questions</label>
+        <select id="question-count">
+            <option value="10">10 Questions</option>
+            <option value="20">20 Questions</option>
+            <option value="30">30 Questions</option>
+        </select>
+    </div>
+
+    <button id="start-quiz-btn" class="primary-btn">
+        Start Quiz →
+    </button>
+
+</section>
+
+
+        <!-- Quiz Heading -->
+        <section class="quiz-heading hidden" id="quiz-heading">
+
+           <span class="subject-label" id="quiz-subject">
+                JAVA PROGRAMMING
+            </span>
+
+            <h1>Test Your Java Knowledge</h1>
+
+            <p>
+                Answer the following questions and evaluate your preparation.
+            </p>
+
+        </section>
+
+
+        <!-- Quiz Area -->
+        <section class="quiz-card hidden" id="quiz-area">
+
+            <div class="quiz-top">
+
+                <span id="question-number">
+                    Question 1 of 10
+                </span>
+
+                <span id="answered-count">
+                    Answered: 0/10
+                </span>
+
+            </div>
+
+
+            <!-- Progress Bar -->
+            <div class="progress-track">
+
+                <div
+                    class="progress-fill"
+                    id="progress-bar">
+                </div>
+
+            </div>
+
+
+            <!-- Question -->
+            <div class="question-content">
+
+                <h2 id="question-text">
+                    Loading question...
+                </h2>
+
+                <div
+                    class="options-container"
+                    id="options-container">
+                </div>
+
+            </div>
+
+
+            <!-- Navigation Buttons -->
+            <div class="quiz-navigation">
+
+                <button
+                    id="previous-btn"
+                    class="secondary-btn">
+                    ← Previous
+                </button>
+
+                <button
+                    id="next-btn"
+                    class="primary-btn">
+                    Next →
+                </button>
+
+                <button
+                    id="submit-btn"
+                    class="submit-btn hidden">
+                    Submit Quiz
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Result Area -->
+        <section id="result-area" class="result-card hidden">
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p>Your Java assessment result is ready.</p>
+
+
+            <div class="score-circle">
+
+                <span id="score-percentage">0%</span>
+
+                <small>Score</small>
+
+            </div>
+
+
+            <!-- Result Statistics -->
+            <div class="result-stats">
+
+                <div>
+                    <h2 id="correct-count">0</h2>
+                    <p>Correct</p>
+                </div>
+
+                <div>
+                    <h2 id="wrong-count">0</h2>
+                    <p>Incorrect</p>
+                </div>
+
+                <div>
+                    <h2 id="unanswered-count">0</h2>
+                    <p>Unanswered</p>
+                </div>
+
+            </div>
+
+
+            <!-- Answer Review -->
+            <h2 class="review-heading">
+                Answer Review
+            </h2>
+
+            <div id="review-container"></div>
+
+
+            <!-- Result Actions -->
+            <div class="result-actions">
+
+                <button
+                    onclick="restartQuiz()"
+                    class="primary-btn">
+                    Try Again
+                </button>
+
+                <a
+                    href="index.html"
+                    class="dashboard-btn">
+                    Back to Dashboard
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="js/quiz.js"></script>
+
+</body>
+
+</html>

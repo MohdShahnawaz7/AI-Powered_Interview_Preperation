@@ -1,0 +1,195 @@
+
+[
+  {
+    "id": 1,
+    "subject": "Java Programming",
+    "difficulty": "Easy",
+    "question": "Which keyword is used to create a class in Java?",
+    "options": ["function", "class", "define", "object"],
+    "answer": 1,
+    "explanation": "The class keyword is used to declare a class."
+  },
+  {
+    "id": 2,
+    "subject": "Java Programming",
+    "difficulty": "Easy",
+    "question": "Which method is the entry point of Java?",
+    "options": ["start()", "run()", "main()", "execute()"],
+    "answer": 2,
+    "explanation": "The main() method is the entry point of a Java application."
+  },
+  {
+    "id": 3,
+    "subject": "Java Programming",
+    "difficulty": "Easy",
+    "question": "Which is not a primitive data type?",
+    "options": ["int", "char", "boolean", "String"],
+    "answer": 3,
+    "explanation": "String is a class, not a primitive data type."
+  },
+  {
+    "id": 4,
+    "subject": "Java Programming",
+    "difficulty": "Medium",
+    "question": "Which keyword is used for inheritance?",
+    "options": ["implements", "extends", "inherits", "super"],
+    "answer": 1,
+    "explanation": "The extends keyword is used for class inheritance."
+  },
+  {
+    "id": 5,
+    "subject": "Java Programming",
+    "difficulty": "Medium",
+    "question": "Same method name with different parameters is called?",
+    "options": ["Overloading", "Overriding", "Inheritance", "Encapsulation"],
+    "answer": 0,
+    "explanation": "Method overloading allows methods with different parameters."
+  },
+  {
+    "id": 6,
+    "subject": "Java Programming",
+    "difficulty": "Medium",
+    "question": "Which collection does not allow duplicates?",
+    "options": ["ArrayList", "LinkedList", "HashSet", "Vector"],
+    "answer": 2,
+    "explanation": "HashSet stores unique elements."
+  },
+  {
+    "id": 7,
+    "subject": "Java Programming",
+    "difficulty": "Easy",
+    "question": "Which keyword prevents variable reassignment?",
+    "options": ["static", "final", "private", "constant"],
+    "answer": 1,
+    "explanation": "The final keyword prevents reassignment."
+  },
+  {
+    "id": 8,
+    "subject": "Java Programming",
+    "difficulty": "Medium",
+    "question": "Which block handles exceptions?",
+    "options": ["try-catch", "if-else", "for-loop", "switch"],
+    "answer": 0,
+    "explanation": "try-catch is used for exception handling."
+  },
+  {
+    "id": 9,
+    "subject": "Java Programming",
+    "difficulty": "Easy",
+    "question": "Which operator compares primitive values?",
+    "options": ["=", "==", "!=", "&&"],
+    "answer": 1,
+    "explanation": "The == operator compares primitive values."
+  },
+  {
+    "id": 10,
+    "subject": "Java Programming",
+    "difficulty": "Easy",
+    "question": "Which keyword creates an object?",
+    "options": ["this", "super", "new", "static"],
+    "answer": 2,
+    "explanation": "The new keyword creates an object."
+  }
+
+,
+{
+  "id": 11,
+  "subject": "Java Programming",
+  "topic": "OOP",
+  "difficulty": "Easy",
+  "question": "Which concept allows a class to acquire properties of another class?",
+  "options": ["Encapsulation", "Inheritance", "Polymorphism", "Abstraction"],
+  "answer": 1,
+  "explanation": "Inheritance allows one class to acquire properties and methods of another class."
+},
+{
+  "id": 12,
+  "subject": "Java Programming",
+  "topic": "OOP",
+  "difficulty": "Easy",
+  "question": "Which keyword refers to the current object in Java?",
+  "options": ["super", "static", "this", "final"],
+  "answer": 2,
+  "explanation": "The this keyword refers to the current object."
+},
+{
+  "id": 13,
+  "subject": "Java Programming",
+  "topic": "OOP",
+  "difficulty": "Easy",
+  "question": "Which keyword is used to implement an interface?",
+  "options": ["extends", "implements", "interface", "inherit"],
+  "answer": 1,
+  "explanation": "A class uses the implements keyword to implement an interface."
+},
+{
+  "id": 14,
+  "subject": "Java Programming",
+  "topic": "Collections",
+  "difficulty": "Medium",
+  "question": "Which collection allows dynamic resizing?",
+  "options": ["Array", "ArrayList", "int", "String"],
+  "answer": 1,
+  "explanation": "ArrayList can dynamically grow or shrink as elements are added or removed."
+},
+{
+  "id": 15,
+  "subject": "Java Programming",
+  "topic": "Collections",
+  "difficulty": "Medium",
+  "question": "Which interface stores key-value pairs through a Map implementation?",
+  "options": ["List", "Set", "Map", "Queue"],
+  "answer": 2,
+  "explanation": "The Map interface represents key-value mappings."
+},
+{
+  "id": 16,
+  "subject": "Java Programming",
+  "topic": "Exception Handling",
+  "difficulty": "Medium",
+  "question": "Which type of exception must generally be handled or declared?",
+  "options": ["Checked Exception", "Unchecked Exception", "Error", "Runtime Exception"],
+  "answer": 0,
+  "explanation": "Checked exceptions are checked by the compiler and must be caught or declared."
+},
+{
+  "id": 17,
+  "subject": "Java Programming",
+  "topic": "Exception Handling",
+  "difficulty": "Medium",
+  "question": "Which block is commonly used to execute cleanup code?",
+  "options": ["try", "catch", "finally", "throw"],
+  "answer": 2,
+  "explanation": "The finally block is commonly used for cleanup and generally executes whether an exception occurs or not."
+},
+{
+  "id": 18,
+  "subject": "Java Programming",
+  "topic": "Strings",
+  "difficulty": "Easy",
+  "question": "Are Java String objects immutable?",
+  "options": ["Yes", "No", "Only sometimes", "Depends on length"],
+  "answer": 0,
+  "explanation": "String objects are immutable, meaning their contents cannot be changed after creation."
+},
+{
+  "id": 19,
+  "subject": "Java Programming",
+  "topic": "Java Basics",
+  "difficulty": "Easy",
+  "question": "Which component executes Java bytecode?",
+  "options": ["JDK", "JVM", "JRE compiler", "JDBC"],
+  "answer": 1,
+  "explanation": "The Java Virtual Machine executes Java bytecode."
+},
+{
+  "id": 20,
+  "subject": "Java Programming",
+  "topic": "Java Basics",
+  "difficulty": "Medium",
+  "question": "What does a static variable belong to?",
+  "options": ["Each object separately", "The class", "The constructor", "The method parameter"],
+  "answer": 1,
+  "explanation": "A static variable belongs to the class and is shared among its instances."
+}
+]

@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InterviewPrep AI | Performance</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/performance.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-icon">✦</span>
+            InterviewPrep <span>AI</span>
+        </div>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="index.html" class="nav-link">▦ Dashboard</a>
+            <a href="practice.html" class="nav-link">▤ My Practice</a>
+            <a href="performance.html" class="nav-link active">◷ Performance</a>
+            <a href="index.html#ai-assistant" class="nav-link">✧ AI Assistant</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Learning Account</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Performance Analytics</h2>
+                <p>Track your learning progress and quiz performance.</p>
+            </div>
+
+            <div class="topbar-right">
+                <div class="avatar">S</div>
+            </div>
+        </header>
+
+        <!-- Overview -->
+        <section class="section performance-overview">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Performance Overview</h2>
+                    <p>Your overall interview preparation statistics.</p>
+                </div>
+            </div>
+
+            <div class="performance-stats">
+
+                <div class="stat-card">
+                    <div class="stat-icon">📝</div>
+                    <p>Total Tests</p>
+                    <h2 id="total-tests">0</h2>
+                    <small>Quiz attempts</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <p>Average Score</p>
+                    <h2 id="average-score">0%</h2>
+                    <small>Across all attempts</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">✓</div>
+                    <p>Correct Answers</p>
+                    <h2 id="total-correct">0</h2>
+                    <small>Total correct responses</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">📚</div>
+                    <p>Questions Attempted</p>
+                    <h2 id="attempted-questions">0</h2>
+                    <small>Correct + incorrect</small>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Performance Charts -->
+<section class="section">
+    <div class="section-heading">
+        <div>
+            <h2>Performance Analytics</h2>
+            <p>Understand your progress through visual reports.</p>
+        </div>
+    </div>
+
+    <div class="analytics-grid">
+
+        <!-- Score Trend -->
+        <div class="analytics-card">
+            <h3>Quiz Score Trend</h3>
+            <p>Track your scores across quiz attempts.</p>
+            <div class="chart-container">
+                <canvas id="scoreTrendChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Subject Performance -->
+        <div class="analytics-card">
+            <h3>Subject-wise Performance</h3>
+            <p>Compare your scores across subjects.</p>
+            <div class="chart-container">
+                <canvas id="subjectChart"></canvas>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- Quiz History -->
+        <section class="section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Quiz History</h2>
+                    <p>Review your previous quiz attempts.</p>
+                </div>
+            </div>
+
+            <div class="history-container">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Total Questions</th>
+                            <th>Correct</th>
+                            <th>Score</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="history-body">
+                        <tr>
+                            <td colspan="5">Loading quiz history...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/performance.js"></script>
+
+</body>
+</html>

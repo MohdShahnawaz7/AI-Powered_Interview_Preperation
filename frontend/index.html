@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InterviewPrep AI | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">  
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-icon">✦</span>
+            InterviewPrep <span>AI</span>
+        </div>
+
+        <p class="menu-title">MENU</p>
+
+       <nav>
+    <a href="index.html" class="nav-link active">▦ Dashboard</a>
+    <a href="practice.html" class="nav-link">▤ My Practice</a>
+   <a href="performance.html" class="nav-link">◷ Performance</a>
+    <a href="#ai-assistant" class="nav-link">✧ AI Assistant</a>
+</nav>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">S</div>
+                <div>
+                    <strong>Student</strong>
+                    <small>Learning Account</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Your personal learning space</p>
+            </div>
+            <div class="topbar-right">
+                <span class="notification">♧</span>
+                <div class="avatar">S</div>
+            </div>
+        </header>
+
+
+        <!-- Welcome Banner -->
+        <section class="welcome-banner">
+            <div>
+                <span class="tag">YOUR INTERVIEW JOURNEY</span>
+                <h1>Good to see you, Student! 👋</h1>
+                <p>Build your skills, practice daily and get ready for your dream job.</p>
+                <button onclick="startPractice()">Start Learning →</button>
+            </div>
+            <div class="banner-art">🚀</div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-grid" id="performance">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📚</div>
+                <p>Available Subjects</p>
+                <h2>04</h2>
+                <small>Explore your subjects</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Tests Completed</p>
+                <h2 id="test-count">0</h2>
+                <small>Keep practising</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">🎯</div>
+                <p>Average Score</p>
+                <h2 id="average-score">0%</h2>
+                <small>Your performance</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⚡</div>
+                <p>Learning Status</p>
+                <h2>Active</h2>
+                <small>Start your journey</small>
+            </div>
+
+        </section>
+
+       <!-- Practice Navigation Card -->
+<section class="section practice-overview">
+
+    <div class="section-heading">
+        <div>
+            <h2>Ready to Practice?</h2>
+            <p>Improve your technical knowledge with subject-wise quizzes.</p>
+        </div>
+    </div>
+
+    <div class="ai-section">
+        <div class="ai-icon">📚</div>
+        <div>
+            <h2>Explore Your Practice Subjects</h2>
+            <p>Practice Java, DBMS, Operating System and Computer Networks.</p>
+
+            <button class="practice-btn"
+                    onclick="window.location.href='practice.html'">
+                Explore Subjects →
+            </button>
+        </div>
+    </div>
+
+</section>
+
+
+        <!-- AI Assistant -->
+        <section class="ai-section" id="ai-assistant">
+            <div class="ai-icon">✧</div>
+            <div>
+                <h2>Your AI Learning Assistant</h2>
+                <p>Get personalized suggestions and identify areas where you need improvement.</p>
+                <span class="coming-soon">AI FEEDBACK MODULE – COMING SOON</span>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
